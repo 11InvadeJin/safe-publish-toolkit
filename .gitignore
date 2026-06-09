@@ -1,0 +1,46 @@
+# --- 安全护栏(safe_init.sh 生成) ---
+# 敏感信息
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*.crt
+*.p12
+credentials/
+config/local.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Node
+node_modules/
+.next/
+dist/
+build/
+
+# 输出 / 临时
+output/
+tmp/
+*.log
+*.tmp
+
+# 系统
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# 数据/模型
+*.parquet
+*.h5
+*.pkl
+*.onnx
+

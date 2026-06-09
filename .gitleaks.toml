@@ -1,0 +1,4 @@
+title = "safe_init.sh 默认配置"
+[extend]
+useDefault = true
+
